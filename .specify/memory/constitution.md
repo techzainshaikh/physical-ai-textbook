@@ -1,55 +1,76 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report:
+- Version change: 1.0.0 → 1.1.0
+- Modified principles:
+  * Principle 1: Foundational Knowledge → AI-Native Content Creation
+  * Principle 2: Modular Architecture → Docusaurus Markdown Standards
+  * Principle 3: Test-First → RAG-Friendly Semantic Blocks
+  * Principle 4: Integration Testing → AI-Spec-Driven Architecture
+  * Principle 5: Observability → Self-Contained Knowledge Chunks
+  * Principle 6: Personalization → Hardware-Based Learning Paths
+- Added sections: Course Architecture Requirements, AI-Native Markup Rules
+- Removed sections: None
+- Templates requiring updates:
+  * .specify/templates/plan-template.md - ⚠ pending
+  * .specify/templates/spec-template.md - ⚠ pending
+  * .specify/templates/tasks-template.md - ⚠ pending
+- Follow-up TODOs: None
+-->
+
+# Physical AI & Humanoid Robotics Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. AI-Native Content Creation
+All textbook content must follow the AI-Native approach with structured markup that enables RAG (Retrieval-Augmented Generation) and semantic understanding. Each chapter section must be written as self-contained knowledge chunks that can be understood by both humans and AI systems.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Docusaurus Markdown Standards
+All content must be written in Docusaurus Markdown format to ensure compatibility with the specified documentation platform. Content must follow the standard Docusaurus v3 structure with proper frontmatter, category configurations, and navigation elements.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. RAG-Friendly Semantic Blocks
+Content must be structured so that embedded RAG chatbots can effectively answer questions at chapter-level, text-level, and chunk-level. Each section must be semantically coherent with clear context and topic boundaries.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. AI-Spec-Driven Architecture (Spec-Kit Plus)
+All content and development must follow the AI Spec-Driven architecture using Spec-Kit Plus methodology. Each chapter must be built using spec, plan, tasks, and implementation phases with clear acceptance criteria.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Self-Contained Knowledge Chunks
+Every content block must be self-contained with sufficient context to understand independently. This ensures that learners can navigate the material non-linearly and that AI systems can properly index and retrieve specific concepts.
 
-### [PRINCIPLE_6_NAME]
+### VI. Hardware-Based Learning Paths
+Content must support multiple learning paths including simulation-only, hardware-based, and hybrid approaches. Each chapter must provide clear paths for different hardware configurations and simulation environments.
 
+## Course Architecture Requirements
 
-[PRINCIPLE__DESCRIPTION]
+The textbook must follow the 8-chapter architecture as specified:
+1. Foundations of Physical AI & Embodied Intelligence
+2. ROS 2 – The Robotic Nervous System
+3. Digital Twin Simulation (Gazebo + Unity)
+4. NVIDIA Isaac Platform (Isaac Sim + Isaac ROS)
+5. Vision-Language-Action (VLA Systems)
+6. Conversational Robotics with LLMs
+7. Humanoid Kinematics, Locomotion & Manipulation
+8. Capstone: Autonomous Humanoid Robot
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+Each chapter must include the required sections: Learning Objectives, Concept Explanation, Architecture Diagram (Text Description), Code Examples (Python + ROS 2), Real-world Applications, Hands-on Lab, and Exercises.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## AI-Native Markup Rules
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Content must use the specified markup conventions:
+- :::info for definitions
+- :::warning for risks and safety
+- ```bash for terminal commands
+- <ai-meta> blocks with keywords, summary, difficulty, and hardware tags
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+
+All content must be developed with:
+- Founder-level, professional, motivational tone
+- Alignment with the Physical AI mission
+- Support for Beginner/Intermediate/Advanced toggles
+- Urdu-translation ready phrasing
+- Strict adherence to specified technology stack (Docusaurus v3, GitHub Pages, context7)
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other practices for the Physical AI & Humanoid Robotics textbook project. All amendments must be documented with proper approval and migration plans. All PRs and reviews must verify compliance with these principles. Complexity must be justified and aligned with the overall Physical AI mission.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.0 | **Ratified**: 2025-06-13 | **Last Amended**: 2025-12-07
